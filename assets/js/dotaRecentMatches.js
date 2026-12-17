@@ -32,6 +32,7 @@ async function loadRecentDotaMatches() {
                 data.error
             );
         }
+        
 
 
         container.innerHTML = "";
@@ -49,6 +50,7 @@ async function loadRecentDotaMatches() {
 
                 <div
                     data-match-id="${match.match_id}"
+                    data-match-seq="${match.match_seq_num}"
                     class="recent-dota-match
                         bg-white
                         border border-gray-200
