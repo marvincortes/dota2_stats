@@ -1,0 +1,27 @@
+{
+  "name": "dota2_stats",
+  "version": "1.0.0",
+  "description": "My Dota 2 Statistics Website",
+  "main": "tailwind.config.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "tailwindcss -i ./src/input.css -o ./assets/css/output.css --minify",
+    "watch": "tailwindcss -i ./src/input.css -o ./assets/css/output.css --watch"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/marvincortes/dota2_stats.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/marvincortes/dota2_stats/issues"
+  },
+  "homepage": "https://github.com/marvincortes/dota2_stats#readme",
+  "devDependencies": {
+    "tailwindcss": "^3.4.17"
+  }
+  
+}

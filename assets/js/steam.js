@@ -1,4 +1,4 @@
-const API_URL = "https://dota2-api.cortesmarvinpage.workers.dev";
+const API_URL = "https://api.mythsmainit.site";
 
 async function loadSteam() {
     const container = document.querySelector(".steam-games-container");
